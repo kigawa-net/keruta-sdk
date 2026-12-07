@@ -119,7 +119,7 @@ jobs:
 
       - name: Create Pull Request to main
         id: create_pr
-        uses: actions/github-script@v7
+        uses: https://github.com/actions/github-script@v7
         with:
           script: |
             const branch = `${{ steps.create_branch.outputs.branch_name }}`;
